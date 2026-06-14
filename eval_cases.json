@@ -1,0 +1,29 @@
+[
+  {
+    "question": "蓝海科技有哪些产品？",
+    "expected_file": "company_intro.txt",
+    "expected_keyword": "AI 学习助手"
+  },
+  {
+    "question": "蓝海科技的目标用户是谁？",
+    "expected_file": "company_intro.txt",
+    "expected_keyword": "大学生"
+  },
+  {
+    "question": "蓝海科技的办公时间是什么？",
+    "expected_file": "employee_policy.txt",
+    "expected_keyword": "上午九点"
+  },
+  {
+    "question": "员工遇到系统使用问题应该联系谁？",
+    "expected_type": "keyword",
+    "expected_file": "employee_policy.txt",
+    "expected_keyword": "知识管理团队"
+  },
+  {
+    "question": "蓝海科技的 CEO 是谁？",
+    "expected_type": "no_answer",
+    "expected_file": "",
+    "expected_keyword": "CEO"
+  }
+]
